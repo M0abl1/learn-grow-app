@@ -1,4 +1,5 @@
 # 📚 Learn & Grow
+
 [![Testes](https://github.com/M0abl1/learn-grow-app/actions/workflows/tests.yml/badge.svg)](https://github.com/M0abl1/learn-grow-app/actions/workflows/tests.yml)
 
 Aplicativo Flutter de estudos e produtividade: cursos, lista de tarefas, calendário de eventos e anotações em um só lugar, com tema claro e escuro.
